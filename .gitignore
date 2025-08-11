@@ -1,0 +1,9 @@
+# Ignore local environment variables
+.env
+
+# Ignore Jupyter auto-saves
+.ipynb_checkpoints/
+
+# Ignore other temporary files
+__pycache__/
+*.pyc
